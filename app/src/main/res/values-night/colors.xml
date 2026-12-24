@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Flat borderless dark widget palette -->
+    <color name="ios_accent_red">#FFFF453A</color>
+    <color name="ios_accent_red_soft">#FF2E1514</color>
+    <color name="ios_solar_cyan">#FF22D3EE</color>
+    <color name="ios_solar_cyan_soft">#3322D3EE</color>
+    <color name="ios_lunar_white">#FFFFFFFF</color>
+    <color name="ios_lunar_purple">#FFFFFFFF</color>
+    <color name="ios_lunar_purple_soft">#26FFFFFF</color>
+    <color name="ios_widget_bg">#FF141418</color>
+    <color name="ios_widget_border">#00000000</color>
+    <color name="ios_widget_divider">#33FFFFFF</color>
+    <color name="ios_widget_text_primary">#FFFFFFFF</color>
+    <color name="ios_widget_text_secondary">#D9FFFFFF</color>
+    <color name="ios_widget_text_tertiary">#A6FFFFFF</color>
+    <color name="ios_widget_pill_bg">#29FFFFFF</color>
+    <color name="ios_good_jade">#FF30D158</color>
+    <color name="ios_good_jade_bg">#3330D158</color>
+</resources>

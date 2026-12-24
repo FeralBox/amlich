@@ -1,0 +1,6 @@
+{
+  "name": "Âm Lịch",
+  "description": "Ứng dụng âm lịch Việt Nam thiết kế phẳng tối giản phong cách iOS kèm widget màn hình chính.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

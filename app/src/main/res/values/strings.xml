@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">Âm Lịch</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Hôm nay</string>
+    <string name="nav_month">Tháng</string>
+    <string name="nav_weather">Thời tiết</string>
+    <string name="nav_convert">Đổi ngày</string>
+    <string name="nav_prayers">Văn khấn</string>
+
+    <!-- Common labels -->
+    <string name="label_today_button">Hôm nay</string>
+    <string name="label_lunar_prefix">Âm lịch</string>
+    <string name="label_solar_prefix">Dương lịch</string>
+    <string name="label_leap_month">nhuận</string>
+    <string name="label_month_prefix">Tháng</string>
+    <string name="label_year_prefix">Năm</string>
+    <string name="label_day_prefix">Ngày</string>
+    <string name="label_hour_prefix">Giờ</string>
+    <string name="label_solar_term">Tiết khí</string>
+    <string name="label_good_hours">Giờ hoàng đạo</string>
+    <string name="label_good_day">Hoàng đạo</string>
+    <string name="label_bad_day">Hắc đạo</string>
+    <string name="label_normal_day">Bình thường</string>
+    <string name="label_moon_phase">Chu kỳ trăng</string>
+    <string name="label_can_chi">Can Chi</string>
+    <string name="label_first_day">Mùng 1</string>
+    <string name="label_full_moon">Rằm</string>
+    <string name="label_view_detail">Xem chi tiết</string>
+    <string name="label_close">Đóng</string>
+    <string name="label_holiday">Ngày lễ</string>
+    <string name="label_no_holiday">Không có ngày lễ đặc biệt</string>
+
+    <!-- Converter -->
+    <string name="convert_solar_to_lunar">Dương → Âm</string>
+    <string name="convert_lunar_to_solar">Âm → Dương</string>
+    <string name="convert_result_title">Kết quả quy đổi</string>
+    <string name="convert_leap_toggle">Tháng nhuận</string>
+    <string name="convert_jump_to_day">Xem trên lịch ngày</string>
+    <string name="upcoming_holidays_title">Ngày lễ sắp tới</string>
+    <string name="holiday_today">Hôm nay</string>
+    <string name="holiday_tomorrow">Ngày mai</string>
+    <string name="holiday_in_days">Còn %1$d ngày</string>
+    <string name="invalid_lunar_date">Ngày âm lịch này không tồn tại trong năm đã chọn.</string>
+    <string name="custom_event_add_button">Thêm ngày</string>
+    <string name="custom_event_sheet_title">Thêm ngày kỷ niệm</string>
+    <string name="custom_event_name_label">Tên ngày (sinh nhật, ngày giỗ…)</string>
+    <string name="custom_event_note_label">Ghi chú (không bắt buộc)</string>
+    <string name="custom_event_type_solar">Dương lịch</string>
+    <string name="custom_event_type_lunar">Âm lịch</string>
+    <string name="custom_event_badge">Tự thêm</string>
+    <string name="custom_event_save">Lưu ngày này</string>
+    <string name="custom_event_delete_title">Xóa ngày tự thêm?</string>
+    <string name="custom_event_delete_desc">Ngày \"%1$s\" sẽ bị xóa khỏi danh sách ngày lễ sắp tới và widget.</string>
+    <string name="custom_event_delete_action">Xóa</string>
+    <string name="label_cancel">Hủy</string>
+
+    <!-- Weather -->
+    <string name="weather_open_google">Mở dự báo trên Google</string>
+    <string name="weather_error_generic">Chưa tải được dữ liệu thời tiết. Vui lòng thử lại.</string>
+    <string name="weather_location_denied">Bạn chưa cấp quyền vị trí. Vui lòng chọn khu vực thủ công.</string>
+
+    <!-- Văn khấn & Family Profile -->
+    <string name="family_profile_title">Thông tin gia đình</string>
+    <string name="family_profile_empty_hint">Điền tên gia chủ, năm sinh, thành viên &amp; địa chỉ để tự động tải vào bài khấn</string>
+    <string name="family_autosave_hint">Tự động lưu — chỉ mất khi bạn nhấn nút Xóa</string>
+    <string name="family_homeowner_name">Họ và tên gia chủ</string>
+    <string name="family_birth_year">Năm sinh gia chủ</string>
+    <string name="family_address">Địa chỉ nơi ở</string>
+    <string name="family_members_title">Danh sách thành viên</string>
+    <string name="family_add_member">Thêm thành viên mới</string>
+    <string name="family_save">Lưu thông tin</string>
+    <string name="family_clear_all">Xóa tất cả thông tin</string>
+    <string name="family_clear_confirm_title">Xóa thông tin gia đình?</string>
+    <string name="family_clear_confirm_desc">Toàn bộ tên gia chủ, năm sinh, địa chỉ và thành viên sẽ bị xóa khỏi thiết bị.</string>
+    <string name="family_clear_confirm_action">Xóa tất cả</string>
+    <string name="prayer_copy">Sao chép bài khấn</string>
+    <string name="prayer_copied">Đã sao chép bài văn khấn.</string>
+
+    <!-- Settings & Widgets -->
+    <string name="settings_title">Cài đặt &amp; Widget</string>
+    <string name="settings_appearance">Giao diện</string>
+    <string name="theme_system">Hệ thống</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="settings_week_start">Ngày đầu tuần</string>
+    <string name="week_start_monday">Thứ Hai</string>
+    <string name="week_start_sunday">Chủ Nhật</string>
+    <string name="settings_widgets_title">Widget màn hình chính</string>
+    <string name="widget_opacity_label">Độ mờ nền widget</string>
+    <string name="widget_5x2_title">Widget 5×2 (Lịch &amp; Thời tiết)</string>
+    <string name="widget_5x2_desc">Ngày âm dương kèm vị trí, nhiệt độ, độ ẩm, gió &amp; chỉ số bụi mịn PM2.5</string>
+    <string name="widget_holiday_title">Widget Đếm ngược lễ</string>
+    <string name="widget_holiday_desc">Hiển thị số ngày còn lại đến ngày lễ hoặc ngày tự thêm sắp tới</string>
+    <string name="widget_add_button">Thêm</string>
+    <string name="widget_pin_unsupported">Thiết bị không hỗ trợ ghim tự động. Hãy nhấn giữ màn hình chính → Widget → chọn Âm Lịch.</string>
+    <string name="widget_pin_requested">Đã gửi yêu cầu thêm widget ra màn hình chính.</string>
+    <string name="widget_hint">Bạn cũng có thể nhấn giữ khoảng trống trên màn hình chính → chọn Widget → tìm Âm Lịch để thêm thủ công.</string>
+    <string name="settings_about_title">Thông tin</string>
+    <string name="settings_about_desc">Tính toán theo múi giờ Việt Nam (UTC+7), thuật toán thiên văn Hồ Ngọc Đức.</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_settings">Cài đặt và widget</string>
+    <string name="cd_prev_day">Ngày trước</string>
+    <string name="cd_next_day">Ngày sau</string>
+    <string name="cd_prev_month">Tháng trước</string>
+    <string name="cd_next_month">Tháng sau</string>
+    <string name="cd_moon_phase">Pha mặt trăng</string>
+    <string name="cd_decrease">Giảm</string>
+    <string name="cd_increase">Tăng</string>
+</resources>

@@ -1,0 +1,42 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Flat iOS Light Palette
+val IosLightBackground = Color(0xFFF2F2F7)
+val IosLightSurface = Color(0xFFFFFFFF)
+val IosLightSurfaceSecondary = Color(0xFFE9E9EE)
+val IosLightHairline = Color(0xFFDCDCE2)
+val IosLightTextPrimary = Color(0xFF111114)
+val IosLightTextSecondary = Color(0xFF6E6E73)
+val IosLightTextTertiary = Color(0xFF8E8E93)
+val IosLightCrimson = Color(0xFFD92D20)
+val IosLightCrimsonSoft = Color(0xFFFFEBEA)
+val IosLightSolarCyan = Color(0xFF0891B2)
+val IosLightSolarCyanSoft = Color(0xFFE3F5F9)
+// High-contrast ink on light mode so text stays legible; pure white in dark mode
+val IosLightLunarText = Color(0xFF1C1C1E)
+val IosLightLunarSoft = Color(0xFFE9E9EE)
+val IosLightJade = Color(0xFF0E7C66)
+val IosLightJadeSoft = Color(0xFFE5F4EF)
+val IosLightAmber = Color(0xFFB45309)
+val IosLightAmberSoft = Color(0xFFFEF3E2)
+
+// Flat iOS Dark Palette (OLED-friendly, default)
+val IosDarkBackground = Color(0xFF000000)
+val IosDarkSurface = Color(0xFF141416)
+val IosDarkSurfaceSecondary = Color(0xFF222226)
+val IosDarkHairline = Color(0xFF2C2C30)
+val IosDarkTextPrimary = Color(0xFFF5F5F7)
+val IosDarkTextSecondary = Color(0xFFAEAEB2)
+val IosDarkTextTertiary = Color(0xFF8E8E93)
+val IosDarkCrimson = Color(0xFFFF453A)
+val IosDarkCrimsonSoft = Color(0xFF301615)
+val IosDarkSolarCyan = Color(0xFF22D3EE)
+val IosDarkSolarCyanSoft = Color(0xFF0D2930)
+val IosDarkLunarText = Color(0xFFFFFFFF)
+val IosDarkLunarSoft = Color(0xFF242428)
+val IosDarkJade = Color(0xFF30D158)
+val IosDarkJadeSoft = Color(0xFF12281A)
+val IosDarkAmber = Color(0xFFFFD60A)
+val IosDarkAmberSoft = Color(0xFF2E270D)
